@@ -1,8 +1,10 @@
 import argparse
+import base64
 import glob
 import os
 import random
 import shutil
+import subprocess
 import sys
 
 from datetime import datetime
@@ -422,8 +424,9 @@ class MainWindow(QMainWindow):
             return
 
         code = self.selected_media.code
-        dest_path = fr"C:\Storage\Programming\ContentManager_V3\thumbs\{code}"
-        shutil.copyfile(src_path, dest_path)
+        with open(src_path, "rb") as f:
+            b64_data = base64.b64encode(f.read()).decode("utf-8")
+            update_db(self, column='Thumb', value=b64_data)
 
         for button in self.selector_panel.selector_buttons:
             if button.med_item.code == code:
@@ -458,14 +461,14 @@ class MainWindow(QMainWindow):
         self.select_media(code)
 
     def play_video(self):
-        directory = fr"{os.path.dirname(self.db_path)}\Videos"
+        directory = fr"{os.path.dirname(self.db_path)}/Videos"
         video_fname = [p for p in os.listdir(directory) if str(self.selected_media.code) in p]
 
         if video_fname:
             video_path = os.path.join(directory, video_fname[0])
 
             if os.path.exists(video_path):
-                os.startfile(video_path)
+                subprocess.Popen(["vlc", "--fullscreen", video_path])
 
 
 def main():
