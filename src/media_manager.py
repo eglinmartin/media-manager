@@ -4,8 +4,8 @@ import glob
 import os
 import random
 import shutil
+import subprocess
 import sys
-from cgitb import handler
 
 from datetime import datetime
 from PyQt5.QtCore import Qt, QTimer
@@ -15,7 +15,7 @@ from PyQt5.QtWidgets import QApplication, QMainWindow, QWidget, QGridLayout, QLa
 
 from browser_panel import BrowserPanel
 from constants import Colour
-from handler import Media, insert_row, load_media_from_json, update_db, populate_thumbs
+from handler import Media, insert_row, load_media_from_json, update_db
 from preview_panel import PreviewPanel
 from selector_panel import SelectorPanel
 
@@ -223,7 +223,6 @@ class MainWindow(QMainWindow):
         self.db_path = db
         self.screen_scale = screen_scale
 
-
         self.min_width = int(screen.size().width())
         self.min_height = int(screen.size().height())
 
@@ -231,6 +230,8 @@ class MainWindow(QMainWindow):
 
         self.setMinimumSize(self.min_width, self.min_height)
         self.showFullScreen()
+
+        self.font_multiplier = self.min_width / 1280
 
         self.thumb_cache = {}
 
@@ -447,7 +448,8 @@ class MainWindow(QMainWindow):
 
         self.media.append(Media(
             title=file_name, director='Unknown', cast=['Unknown',], code=code,
-            date=datetime.fromisoformat('1900-01-01'), media_type='Video', tags=[], favourite=False, archive=False)
+            date=datetime.fromisoformat('1900-01-01'), media_type='Video', tags=[], favourite=False, archive=False,
+            thumb='')
         )
 
         src_path = file_path
@@ -460,14 +462,14 @@ class MainWindow(QMainWindow):
         self.select_media(code)
 
     def play_video(self):
-        directory = fr"{os.path.dirname(self.db_path)}\Videos"
+        directory = fr"{os.path.dirname(self.db_path)}/Videos"
         video_fname = [p for p in os.listdir(directory) if str(self.selected_media.code) in p]
 
         if video_fname:
             video_path = os.path.join(directory, video_fname[0])
 
             if os.path.exists(video_path):
-                os.startfile(video_path)
+                subprocess.Popen(["vlc", "--fullscreen", video_path])
 
 
 def main():
@@ -476,7 +478,6 @@ def main():
     parser.add_argument('-s', '--screen_scale', type=str, required=True)
     args = parser.parse_args()
     media = load_media_from_json(args.db_path)
-
     library_name = os.path.basename(args.db_path)
     screen_scale = float(args.screen_scale)
 

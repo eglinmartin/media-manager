@@ -7,6 +7,7 @@
     <list default="true" id="b09d4f8b-2cb0-42f0-8da3-4515a9898862" name="Changes" comment="Refactor colours enum">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/browser_panel.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/browser_panel.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/handler.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/handler.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/media_manager.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/media_manager.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/preview_panel.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/preview_panel.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/selector_panel.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/selector_panel.py" afterDir="false" />
@@ -26,7 +27,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="master" />
+        <entry key="$PROJECT_DIR$" value="feature/ui_redesign" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -43,6 +44,65 @@
     &quot;accountId&quot;: &quot;ca3cf777-b656-46cd-a680-9915a1a34e96&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000004895881262" />
+      <entry key="MS500" value="1.0866894355707115" />
+      <entry key="S2" value="1.5426146859409036" />
+      <entry key="S5" value="1.783062844292937" />
+      <entry key="S10" value="1.8849083818638723" />
+      <entry key="S30" value="1.9600623447155177" />
+      <entry key="S60" value="1.9798277117511618" />
+      <entry key="M2" value="1.9898624711297836" />
+      <entry key="M5" value="1.9959325889932926" />
+      <entry key="M10" value="1.9979642223012268" />
+      <entry key="M15" value="1.9986423539624734" />
+      <entry key="M30" value="1.9993209464243573" />
+      <entry key="H1" value="1.9996604155533806" />
+      <entry key="H2" value="1.9998301933595426" />
+      <entry key="H4" value="1.9999150930751783" />
+      <entry key="D1" value="1.999985848345199" />
+      <entry key="W1" value="1.9999979783227668" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="6.624044637411237E-4" />
+      <entry key="MS500" value="0.23719783153315663" />
+      <entry key="S2" value="0.9703316306867638" />
+      <entry key="S5" value="1.4620599704167019" />
+      <entry key="S10" value="1.7028790845945365" />
+      <entry key="S30" value="1.8938332215110576" />
+      <entry key="S60" value="1.9459648822841262" />
+      <entry key="M2" value="1.9727396718511183" />
+      <entry key="M5" value="1.9890369731543107" />
+      <entry key="M10" value="1.9945086175668547" />
+      <entry key="M15" value="1.9963368813147448" />
+      <entry key="M30" value="1.9981673411366199" />
+      <entry key="H1" value="1.9990833955024891" />
+      <entry key="H2" value="1.9995416289615708" />
+      <entry key="H4" value="1.999770797280464" />
+      <entry key="D1" value="1.999961797157564" />
+      <entry key="W1" value="1.999994542392567" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 7
@@ -55,24 +115,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.Content Manager.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Movies.executor&quot;: &quot;Run&quot;,
-    &quot;Python.NSFW.executor&quot;: &quot;Run&quot;,
-    &quot;Python.contentmanager.executor&quot;: &quot;Run&quot;,
-    &quot;Python.scratch_16.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/archive__media&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Storage/Coding/Games&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.Content Manager.executor": "Run",
+    "Python.Movies.executor": "Run",
+    "Python.NSFW.executor": "Run",
+    "Python.contentmanager.executor": "Run",
+    "Python.scratch_16.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Storage/Coding/Games",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
-      &quot;Python&quot;
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "Python"
     ]
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Python.NSFW">
     <configuration name="Movies" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="ContentManager_V3" />
@@ -87,6 +147,8 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/media_manager.py" />
       <option name="PARAMETERS" value="-db &quot;C:\Storage\Videos\Movies\Movies.db&quot; -s 1.25" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -105,12 +167,15 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~/Projects/media-manager/.venv" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
-      <option name="IS_MODULE_SDK" value="true" />
+      <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/media_manager.py" />
-      <option name="PARAMETERS" value="-db &quot;C:\Storage\Videos\Porn\Porn.db&quot; -s 1.25" />
+      <option name="PARAMETERS" value="-db &quot;$USER_HOME$/Videos/.Porn/Porn.db&quot; -s 1.25" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="true" />
       <option name="MODULE_MODE" value="false" />
@@ -127,11 +192,12 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="SDK_NAME" value="Python 3.12 (ContentManager_V3)" />
       <option name="WORKING_DIRECTORY" value="$APPLICATION_CONFIG_DIR$/scratches" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$APPLICATION_CONFIG_DIR$/scratches/scratch_16.py" />
       <option name="PARAMETERS" value="C:\Storage\Programming\ContentManager_V3\thumbs C:\Storage\Programming\ContentManager_V3\thumbs_small" />
       <option name="SHOW_COMMAND_LINE" value="false" />

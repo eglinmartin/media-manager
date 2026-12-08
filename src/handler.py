@@ -36,7 +36,7 @@ def load_media_from_json(db_path: str) -> List[Media]:
         Media(
             title=row[column_names.index('Title')],
             director=row[column_names.index('Director')],
-            cast=row[column_names.index('Cast')].split(', '),
+            cast=row[column_names.index('Actors')].split(', '),
             code=row[column_names.index('ID')],
             date=datetime.fromisoformat(row[column_names.index('Date')]),
             media_type=row[column_names.index('Type')].split(', '),
@@ -57,7 +57,7 @@ def insert_row(player, file_name, code):
 
     query = f"""
         INSERT INTO Media
-        ("ID", "Title", "Director", "Cast", "Date", "Type", "Favourite", "Archive", "Thumb")
+        ("ID", "Title", "Director", "Actors", "Date", "Type", "Favourite", "Archive", "Thumb")
         VALUES ({code}, "{file_name.strip("'")}", 'Unknown', 'Unknown', '1900-01-01', 'Video', 0, 0, NULL);
     """
     cursor.execute(query)
@@ -115,7 +115,7 @@ def update_db(player, column: str, value: str):
                 med.title = value
             elif column == 'Director':
                 med.director = value
-            elif column == 'Cast':
+            elif column == 'Actors':
                 med.cast = [value]
             elif column == 'Tags':
                 med.tags = value
